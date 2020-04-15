@@ -23,6 +23,7 @@ This form was used for task 1.5, 1.6, 1.7, 1.8, 1.9 and 1.10 and, as the name su
 ![1 3 4](https://user-images.githubusercontent.com/60743169/79303324-86f4f600-7ee6-11ea-958a-3aaf07bdb1c6.PNG)
 ## Testing
 This was the testing that was required for task 1.9
+
 | Test | Data | Expected | Actual | Comment |
 | 78 + 98 | 78 and 98 | 176 | 176 | Works as expected. No errors |
 | 154 - 36 | 154 and 36 | 118 | 118 | Works as expected. No errors |
