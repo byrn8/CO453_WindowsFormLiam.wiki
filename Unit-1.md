@@ -10,12 +10,21 @@ This form was used for tasks 1.1, 1.2 and 1.3 and is just a basic form that will
 ## Form Description
 This form was used for task 1.4 and will do the same as the previous tasks but this time will allow the user to input the variables for the messages instead of them being predefined.
 ## Screenshots
+![1 2 1](https://user-images.githubusercontent.com/60743169/79302261-ba825100-7ee3-11ea-8896-71d7c0b78ae5.PNG)
+![1 2 2](https://user-images.githubusercontent.com/60743169/79302270-c110c880-7ee3-11ea-9ecc-56d04d2a8776.PNG)
 
 # Tasks 1.5, 1.6, 1.7, 1.8, 1.9 and 1.10: Calculator
 ## Form Description
 This form was used for task 1.5, 1.6, 1.7, 1.8, 1.9 and 1.10 and, as the name suggests, is a calculator form. The early tasks for this form only implemented four basic calculator functions which were addition, subtraction, multiplication and division. The later tasks implemented some more functions as well as the addition of icons for the four basic features as well.
 ## Screenshots
-
+![1 3 1](https://user-images.githubusercontent.com/60743169/79303286-70e73580-7ee6-11ea-8e57-30a62a4ebe92.PNG)
+![1 3 2](https://user-images.githubusercontent.com/60743169/79303301-7a709d80-7ee6-11ea-8fa9-b9c0f335b7ab.PNG)
+![1 3 3](https://user-images.githubusercontent.com/60743169/79303312-82304200-7ee6-11ea-8aad-8bc304ac9b8f.PNG)
+![1 3 4](https://user-images.githubusercontent.com/60743169/79303324-86f4f600-7ee6-11ea-958a-3aaf07bdb1c6.PNG)
 ## Class Diagrams
 
 ## Testing
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
