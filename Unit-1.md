@@ -25,6 +25,7 @@ This form was used for task 1.5, 1.6, 1.7, 1.8, 1.9 and 1.10 and, as the name su
 This was the testing that was required for task 1.9
 
 | Test | Data | Expected | Actual | Comment |
+| - | - | - | - | - |
 | 78 + 98 | 78 and 98 | 176 | 176 | Works as expected. No errors |
 | 154 - 36 | 154 and 36 | 118 | 118 | Works as expected. No errors |
 | 45 x 7 | 45 and 7 | 315 | 315 | Works as expected. No errors |
