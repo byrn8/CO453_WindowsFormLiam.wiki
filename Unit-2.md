@@ -1,1 +1,13 @@
-# Tasks 2.1 to 2.2:
+# Tasks 2.1 to 2.5: RPS Game (Class Exercises)
+## Form Description
+This form was used to make the Rock, Paper, Scissors game class exercises and will generate a random number and play the user in a game. Appropriate messages will also be displayed based on if you won, lost or drew.
+## Screenshots
+![2 1 1](https://user-images.githubusercontent.com/60743169/79408222-beb97780-7f92-11ea-93fc-1a6631c99d58.PNG)
+![2 1 2](https://user-images.githubusercontent.com/60743169/79408237-c6791c00-7f92-11ea-8dd8-ec0d83a987fe.PNG)
+![2 1 3](https://user-images.githubusercontent.com/60743169/79408245-ced15700-7f92-11ea-9663-62a2c6c2aad6.PNG)
+![2 1 4](https://user-images.githubusercontent.com/60743169/79408263-d690fb80-7f92-11ea-9c2a-fc6cb5472ea5.PNG)
+
+# Tasks 2.6 to 2.8: RPS Game (Independent Study)
+## Form Description
+Task 2.6 to 2.8 uses the same form as the class exercises but with added splash screens and game over screens for the independent study tasks.
+## Screenshots
