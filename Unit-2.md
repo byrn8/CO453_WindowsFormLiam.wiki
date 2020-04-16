@@ -17,3 +17,11 @@ Task 2.6 to 2.8 uses the same form as the class exercises but with added splash 
 ![2 2 4](https://user-images.githubusercontent.com/60743169/79417160-2d093480-7fa9-11ea-85b2-60a9358b9634.PNG)
 ![2 2 5](https://user-images.githubusercontent.com/60743169/79417173-32ff1580-7fa9-11ea-8b57-cd6924c0385f.PNG)
 ## Testing
+| Test | Data | Expected | Actual | Comment |
+| - | - | - | - | - |
+| User as Rock VS Computer as Scissors | None | 'You WIN!' message | 'You WIN!' message | Works as expected |
+| User as Rock VS Computer as Paper | None | 'You LOSE!' message | 'You LOSE!' message | Works as expected |
+| User as Rock VS Computer as Rock | None | 'It's a DRAW!' message | 'It's a DRAW!' message | Works as expected |
+| Overall win for the user | None | Displays win screen | Displays win screen | Works as expected |
+| Overall loss for the user | None | Displays lose screen | Displays lose screen | Works as expected |
+| Overall draw | None | Displays draw screen | Displays draw screen | Works as expected |
