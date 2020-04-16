@@ -11,3 +11,9 @@ This form was used to make the Rock, Paper, Scissors game class exercises and wi
 ## Form Description
 Task 2.6 to 2.8 uses the same form as the class exercises but with added splash screens and game over screens for the independent study tasks.
 ## Screenshots
+![2 2 1](https://user-images.githubusercontent.com/60743169/79417118-1367ed00-7fa9-11ea-9e16-1e664b08b21b.PNG)
+![2 2 2](https://user-images.githubusercontent.com/60743169/79417130-1ebb1880-7fa9-11ea-81d2-44601e4d7c67.PNG)
+![2 2 3](https://user-images.githubusercontent.com/60743169/79417144-24b0f980-7fa9-11ea-9d0d-257c12893bb5.PNG)
+![2 2 4](https://user-images.githubusercontent.com/60743169/79417160-2d093480-7fa9-11ea-85b2-60a9358b9634.PNG)
+![2 2 5](https://user-images.githubusercontent.com/60743169/79417173-32ff1580-7fa9-11ea-8b57-cd6924c0385f.PNG)
+## Testing
