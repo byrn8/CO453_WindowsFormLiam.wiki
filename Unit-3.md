@@ -25,7 +25,7 @@ This form was used for task 3.3 to 3.4 and will calculate the overall price of a
 | Chilli Fish Cakes + Vegetable Curry + Cheesecake | None  | £19.50 | £19.50 | Works as expected |
 | Prosciutto + Chicken Lasagne + Ice Cream Sundae | None  | £22.50 | £22.50 | Works as expected |
 
-# Task 3.5: Monkey
+# Tasks 3.5 and 3.6: Monkey
 ## Form Description
 
 ## Screenshots
