@@ -7,5 +7,20 @@ This form was used for task 3.1 and will convert the amount of pounds you enter 
 
 # Task 3.2: Pizza Shop
 ## Form Description
-
+This form was used for task 3.2 and will calculate how much certain pizzas will be based on how large you want it and how many different toppings you want as well.
 ## Screenshots
+![3 2 1](https://user-images.githubusercontent.com/60743169/79533607-2f829180-8070-11ea-8556-b166ec17a96b.PNG)
+![3 2 2](https://user-images.githubusercontent.com/60743169/79533617-36a99f80-8070-11ea-90da-0fc1952ba7c7.PNG)
+
+# Task 3.3 to 3.4: Posh Nosh
+## Form Description
+This form was used for task 3.3 to 3.4 and will calculate the overall price of a meal by adding up the prices of the starters, main course and dessert.
+## Screenshots
+![3 3 1](https://user-images.githubusercontent.com/60743169/79542641-e76d6a00-8083-11ea-8dd7-cec11c85cec0.PNG)
+![3 3 2](https://user-images.githubusercontent.com/60743169/79542662-f0f6d200-8083-11ea-8836-b1ab1b65dc4e.PNG)
+## Testing
+| Test | Data | Expected | Actual | Comment |
+| - | - | - | - | - |
+| Calamari + Steak and Chip + Chocolate Fudge Brownie | None | £28.00 | £28.00 | Works as expected |
+| Chilli Fish Cakes + Vegetable Curry + Cheesecake | None  | £19.50 | £19.50 | Works as expected |
+| Prosciutto + Chicken Lasagne + Ice Cream Sundae | None  | £22.50 | £22.50 | Works as expected |
