@@ -27,5 +27,12 @@ This form was used for task 3.3 to 3.4 and will calculate the overall price of a
 
 # Tasks 3.5 and 3.6: Monkey
 ## Form Description
+This form was used for task 3.5 and 3.6 and is a whack-a-mole-type game where you have to click the monkey that is moving across the screen at a fast pace. It will also tally up how many hits and misses you get as you play.
+## Screenshots
+![3 4 1](https://user-images.githubusercontent.com/60743169/79632505-a5adf380-8157-11ea-935b-4460dc2edaf9.PNG)
+![3 4 2](https://user-images.githubusercontent.com/60743169/79632507-ac3c6b00-8157-11ea-9b78-739e6337800c.PNG)
+
+# Task 3.7: MyPad
+## Form Description
 
 ## Screenshots
