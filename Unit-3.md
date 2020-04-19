@@ -32,7 +32,10 @@ This form was used for task 3.5 and 3.6 and is a whack-a-mole-type game where yo
 ![3 4 1](https://user-images.githubusercontent.com/60743169/79632505-a5adf380-8157-11ea-935b-4460dc2edaf9.PNG)
 ![3 4 2](https://user-images.githubusercontent.com/60743169/79632507-ac3c6b00-8157-11ea-9b78-739e6337800c.PNG)
 
-# Task 3.7: MyPad
+# Tasks 3.7 to 3.10: My Pad
 ## Form Description
-
+This form was used for tasks 3.7 to 3.10 and is a wordpad-esque form where you can write, open and save text based files. The ability to cut, copy, paste and undo has also been added as well as the ability to change back- and foreground colours of the text box.
 ## Screenshots
+![3 5 1](https://user-images.githubusercontent.com/60743169/79684773-de1f0180-822b-11ea-8ad1-a71ee4b96645.PNG)
+![3 5 2](https://user-images.githubusercontent.com/60743169/79684778-e6773c80-822b-11ea-85f8-10d1abc2f9c8.PNG)
+
