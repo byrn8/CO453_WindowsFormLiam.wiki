@@ -34,8 +34,17 @@ This form was used for task 3.5 and 3.6 and is a whack-a-mole-type game where yo
 
 # Tasks 3.7 to 3.10: My Pad
 ## Form Description
-This form was used for tasks 3.7 to 3.10 and is a wordpad-esque form where you can write, open and save text based files. The ability to cut, copy, paste and undo has also been added as well as the ability to change back- and foreground colours of the text box.
+This form was used for tasks 3.7 to 3.10 and is a notepad-esque form where you can write, open and save text based files. The ability to cut, copy, paste and undo has also been added as well as the ability to change back- and foreground colours of the text box.
 ## Screenshots
 ![3 5 1](https://user-images.githubusercontent.com/60743169/79684773-de1f0180-822b-11ea-8ad1-a71ee4b96645.PNG)
 ![3 5 2](https://user-images.githubusercontent.com/60743169/79684778-e6773c80-822b-11ea-85f8-10d1abc2f9c8.PNG)
 
+# Independent Studies
+# Task 3.12: More Monkeys
+## Form Description
+This form was the same one that was used for tasks 3.5 and 3.6 but with this time with 4 extra monkeys and timers added to the game.
+## Screenshots
+![3 4 3](https://user-images.githubusercontent.com/60743169/79756964-544a6380-8313-11ea-93d8-08dafbf4b5cc.PNG)
+
+# Task 3.13: 
+## Form Description
