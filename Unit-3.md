@@ -1,3 +1,4 @@
+# Class Exercises
 # Task 3.1: Currency Converter
 ## Form Description
 This form was used for task 3.1 and will convert the amount of pounds you enter into either dollars, euros or pounds.
