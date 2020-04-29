@@ -18,5 +18,6 @@ This task just adds additional functionality to the calculator form that was don
 
 # Task 1.11: Calculator V2
 ## Form Description
-
+This form was used for the calculator v2 task. I didn't manage to finish the task and all i did was the design of the form.
 ## Screenshots
+![v2](https://user-images.githubusercontent.com/60743169/80634733-d09b2000-8a52-11ea-8465-a7eba739df70.PNG)
