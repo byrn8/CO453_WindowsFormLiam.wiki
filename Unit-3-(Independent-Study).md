@@ -1,6 +1,6 @@
 # Task 3.11: Hit the Target
 ## Form Description
-
+This form was used to make the target form. I unfortunately didn't manage to start this task.
 ## Screenshots
 
 
