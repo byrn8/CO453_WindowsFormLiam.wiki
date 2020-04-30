@@ -1,8 +1,8 @@
 # Task 3.11: Hit the Target
 ## Form Description
-This form was used to make the target form. I unfortunately didn't manage to start this task.
+This form was used to make the target form. I unfortunately didn't manage to start this task and only managed to get the design completed.
 ## Screenshots
-
+![target](https://user-images.githubusercontent.com/60743169/80746368-aceedd00-8b19-11ea-9186-d9f9c480fcfb.PNG)
 
 # Task 3.12: More Monkeys
 ## Form Description
